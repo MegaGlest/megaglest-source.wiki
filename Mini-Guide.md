@@ -29,31 +29,31 @@ for start, basic steps for simpliest commit:
 
 ^ check status
 
-
+|
 
 **git add -u**
 
 ^ adding every removed/moved/renamed file
 
-
+|
 
 **git add .**
 
 ^ adding every modified file and also every new one
 
-
+|
 
 **git clean -ndX**
 
 ^ check what was ignored, (probably some junk or nothing)    
 
-
+|
 
 **git commit -m 'message'**
 
 ^ locally commit
 
-
+|
 
 **push origin master**
 
