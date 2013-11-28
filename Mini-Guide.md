@@ -65,7 +65,9 @@ for start, basic steps for simpliest commit:
 
 ^ push to github
 
-|
+
+ - - -
+
 
 graphical tools:
 
