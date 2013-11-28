@@ -78,7 +78,7 @@ update submodule:
 - - -
 
 
-**push origin master**
+**git push origin master**
 
 ^ push to github
 
