@@ -101,4 +101,4 @@ update submodule:
 
 **git gui** - something like graphical commit helper
 
-**git cola** - simmilar ^ 
+**git cola** - similar ^ 
