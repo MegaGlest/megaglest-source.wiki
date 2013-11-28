@@ -43,6 +43,12 @@ for start, basic steps for simpliest commit:
 
 |
 
+**git reset**
+
+^ if you just added a lot of files (git add ...) and it was somehow a mistake 
+
+|
+
 **git clean -ndX**
 
 ^ check what was ignored, (probably some junk or nothing)    
@@ -58,3 +64,20 @@ for start, basic steps for simpliest commit:
 **push origin master**
 
 ^ push to github
+
+|
+
+graphical tools:
+
+**gitg** - very simple history viewer
+
+**gitk** - ^ faster, but not as simple
+
+**qgit** - ^ good, but based on qt (e.g. on KDE very good)
+
+
+
+
+**git gui** - something like graphical commit helper
+
+**git cola** - simmilar ^ 
