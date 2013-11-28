@@ -13,7 +13,7 @@
 
 update source:
 
-**git rebase**
+**git pull**
 
 
 - - - 
