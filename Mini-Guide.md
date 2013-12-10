@@ -3,8 +3,14 @@
 
 ### cloning:
 
-**git clone https://github.com/MegaGlest/megaglest-source.git .; git submodule init; git submodule update**
+**git clone https://github.com/MegaGlest/megaglest-source.git . && git submodule update --init --recursive**
 
+_____
+
+- 
+then if you have write access to repo and also prefer ssh, then you should just execute:
+
+**com_ad="git@github.com:MegaGlest/megaglest-"; sub_path="data/glest_game"; git config remote.origin.url "$com_ad"source.git; git config submodule."$sub_path".url "$com_ad"data.git; cd "$sub_path"; git config remote.origin.url "$com_ad"data.git; cd ../..**
 
 - - -
 
@@ -19,10 +25,10 @@ update source:
 - - - 
 
 
-update submodule:
+update submodule (most universal way):
 
 
-**git submodule update**  // or  **git submodule update --recursive** // need to try what is the difference
+**git submodule update --init --recursive**
 
 
 - - -
@@ -82,6 +88,14 @@ update submodule:
 
 ^ push to github
 
+
+ - - -
+
+ - - -
+
+small note about submodule: if you want to do anything more advanced than just using it, then on the begining you should choose a submodule branch, e.g.:
+
+**git checkout master**
 
  - - -
 
