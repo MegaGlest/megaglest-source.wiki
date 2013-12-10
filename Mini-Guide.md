@@ -25,7 +25,7 @@ update source:
 - - - 
 
 
-update submodule (most universal way):
+update submodule (the most universal way):
 
 
 **git submodule update --init --recursive**
