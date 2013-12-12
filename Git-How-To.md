@@ -1,14 +1,17 @@
-Since MegaGlest switched to Git and GitHub in late 2013, we need to use some different commands to work with the repositories. In fast there are now multiple repositories. The _engine source code_ is in `megaglest-source`, the _game data_ is in `megaglest-data`. More repositories may be added in the future.
+Since MegaGlest switched to Git and GitHub in late 2013, we need to use some different commands to work with the (now multiple) repositories. 
+
+The _engine source code_ is in `megaglest-source`, the _game data_ is in `megaglest-data`. More repositories may be added in the future.
 
 ## Linux
-### Getting the code (for the first time)
+### Getting the code (first time)
 
 Obviously you need to install Git. On Debian GNU/Linux, Ubuntu and derivatives use:
+
     sudo apt-get install git
 
 #### Without write access
 
-As a "normal user" who does not have write access to the repositories, you do:
+As a "normal user" who does _not_ have write access to the repositories, you do:
 
     git clone https://github.com/MegaGlest/megaglest-source.git .
     cd megaglest-source
@@ -133,7 +136,7 @@ Commit code you just added to your _local_ repository:
 
     git commit
 
-This will spawn an editor (set your preferred EDITOR in ~/.profile) to review the changed files and to add a commit message. Alternatively, pass your commit message directly on the command line:
+This will spawn an editor (set your preferred `EDITOR` in ~/.profile) to review the changed files and to add a commit message. Alternatively, pass your commit message directly on the command line:
 
     git -m "My commit message"
 
