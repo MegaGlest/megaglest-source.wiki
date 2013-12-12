@@ -7,3 +7,7 @@ Please visit [the MegaGlest website](http://megaglest.org) for more information 
 ***
 
 This is the game engine source code repository.
+
+***
+
+If you would like to start working on the source code, please read our [Git How-to](Git-How-To).
