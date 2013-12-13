@@ -106,7 +106,7 @@ To update the _megaglest-source_ repository:
 
 To update the _megaglest-data_ submodule and any other submodules (if any):
 
-    git submodule update --init --recursive
+    git submodule update --recursive
 
 
 ### Useful Git commands
