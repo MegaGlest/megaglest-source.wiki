@@ -13,7 +13,7 @@ Obviously you need to install Git. On Debian GNU/Linux, Ubuntu and derivatives u
 
 As a "normal user" who does _not_ have write access to the repositories, you do:
 
-    git clone https://github.com/MegaGlest/megaglest-source.git .
+    git clone https://github.com/MegaGlest/megaglest-source.git
     cd megaglest-source
     git submodule update --init --recursive
     cd data/glest_game
@@ -30,7 +30,7 @@ You are a MegaGlest developer who has already registered with GitHub and has bee
 To use GitHub over HTTPS, you do:
 
     # This will ask for your standard GitHub username and password
-    git clone https://github.com/MegaGlest/megaglest-source.git .
+    git clone https://github.com/MegaGlest/megaglest-source.git
     cd megaglest-source
     # This may ask for your standard GitHub username and password again
     git submodule update --init --recursive
@@ -67,7 +67,7 @@ Now configure an OpenSSH host profile to make OpenSSH use your new SSH key whene
 
 Now clone the repository. In the first step, OpenSSH will ask you to verify [GitHub's SSH fingerprints](https://help.github.com/articles/what-are-github-s-ssh-key-fingerprints).
 
-    git clone github-megaglest:MegaGlest/megaglest-source.git .
+    git clone github-megaglest:MegaGlest/megaglest-source.git
     cd megaglest-source
 
 Reconfigure your local repository to use SSH instead of HTTPS (the default):
