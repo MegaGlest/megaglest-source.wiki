@@ -16,6 +16,9 @@ As a "normal user" who does _not_ have write access to the repositories, you do:
     git clone https://github.com/MegaGlest/megaglest-source.git .
     cd megaglest-source
     git submodule update --init --recursive
+    cd data/glest_game
+    git checkout master
+    cd ../..
 
 That's it. Read on below on how to track updates.
 
@@ -106,8 +109,7 @@ To update the _megaglest-source_ repository:
 
 To update the _megaglest-data_ submodule and any other submodules (if any):
 
-    git submodule update --recursive
-
+    git submodule foreach git pull
 
 ### Useful Git commands
 
