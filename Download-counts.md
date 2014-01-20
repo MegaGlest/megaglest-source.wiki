@@ -24,7 +24,7 @@ https://api.github.com/repos/MegaGlest/megaglest-source/releases/RELEASE_ID/asse
 An imprecise and error-prone script which returns the download stats for a given Release ID:
 ``` bash
 RELEASE_ID="153116"
-wget -qO- https://api.github.com/repos/MegaGlest/megaglest-source/releases/$RELEASE_ID/assets | awk -F: '/"(name|download_count)":/ {print $2}' | sed -e 's/^ *//' -e 's/,$//' -e ':a;/"$/{N;s/\n//;ba}' -e 's/,$//'
+wget -qO- https://api.github.com/repos/MegaGlest/megaglest-source/releases/$RELEASE_ID/assets | awk -F: '/"(name|download_count)":/ {print $2}' | sed -e 's/^ *//' -e 's/,$//' -e ':a;/"$/{N;s/\n//;ba}' -e 's/,$//' | sort -nrk 2
 ```
 
 ## Steps combined
@@ -33,5 +33,5 @@ An imprecise and error-prone script which returns the download stats for a given
 ``` bash
 TAG="3.9.1"
 RELEASE_ID=`wget -qO- https://api.github.com/repos/MegaGlest/megaglest-source/releases | grep -B1 '"tag_name": "'$TAG'"' | awk -F: '/"id":/ {print $2}' | tr -d ' ,'`
-wget -qO- https://api.github.com/repos/MegaGlest/megaglest-source/releases/$RELEASE_ID/assets | awk -F: '/"(name|download_count)":/ {print $2}' | sed -e 's/^ *//' -e 's/,$//' -e ':a;/"$/{N;s/\n//;ba}' -e 's/,$//'
+wget -qO- https://api.github.com/repos/MegaGlest/megaglest-source/releases/$RELEASE_ID/assets | awk -F: '/"(name|download_count)":/ {print $2}' | sed -e 's/^ *//' -e 's/,$//' -e ':a;/"$/{N;s/\n//;ba}' -e 's/,$//' | sort -nrk 2
 ```
