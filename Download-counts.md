@@ -1,4 +1,4 @@
-To determine the amount of requested (not successfully completed) downloads for a given release, you need to go through the GitHub API in a two step process.
+To determine the amount of requested (not successfully completed) downloads for a given release, you need to go through the [GitHub Releases API](http://developer.github.com/v3/repos/releases/) in a two step process.
 
 ## Step 1
 
