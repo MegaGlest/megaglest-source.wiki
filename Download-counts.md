@@ -1,9 +1,11 @@
 To determine the amount of requested (not successfully completed) downloads for a given release, you need to go through the GitHub API in a two step process.
 
-**Step 1:**
+## Step 1
 
 Determine the GitHub Release "id" which is internal to GitHub's API. For every (git tagged) GitHub Release there is one corresponding Release ID. These are listed (in JSON format, and in correlation to the corresponding git tags) at 
+```
 https://api.github.com/repos/MegaGlest/megaglest-source/releases
+```
 
 An imprecise and error-prone script which returns the release ID for a given git tag:
 ``` bash
@@ -11,10 +13,12 @@ TAG="3.9.1"
 wget -qO- https://api.github.com/repos/MegaGlest/megaglest-source/releases | grep -B1 '"tag_name": "'$TAG'"' | awk -F: '/"id":/ {print $2}' | tr -d ' ,'
 ```
 
-**Step 2:**
+## Step 2
 
 Now that you know the internal Release ID, you can get download stats for each of the files ("assets") you uploaded. These are listed (in JSON format, and in correlation to their filenames) at
+```
 https://api.github.com/repos/MegaGlest/megaglest-source/releases/RELEASE_ID/assets
+```
 (Replace **RELEASE_ID** by the Release ID you determined in step 1.)
 
 An imprecise and error-prone script which returns the download stats for a given Release ID:
@@ -23,7 +27,7 @@ RELEASE_ID="153116"
 wget -qO- https://api.github.com/repos/MegaGlest/megaglest-source/releases/$RELEASE_ID/assets | awk -F: '/"(name|download_count)":/ {print $2}' | sed -e 's/^ *//' -e 's/,$//' -e ':a;/"$/{N;s/\n//;ba}' -e 's/,$//'
 ```
 
-**Combined**
+## Steps combined
 
 An imprecise and error-prone script which returns the download stats for a given release tag:
 ``` bash
