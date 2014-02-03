@@ -39,9 +39,13 @@ If you are not a developer but have a good idea for a proposal, please get in co
 
 == Ideas  ==
 
-'''How to find ideas?''' Obvious sources of projects are the GitHub issue lists ([https://github.com/MegaGlest/megaglest-source/issues engine], [https://github.com/MegaGlest/megaglest-data/issues assets]), the [https://forum.megaglest.org/index.php?board=23.0 bug reports] and [https://forum.megaglest.org/index.php?board=21.0 features requests] on the forums and [https://forum.megaglest.org/index.php?board=20.0 the general forum], as well as your personal experiences when playing the game.
+'''How to find ideas?''' 
 
-=== Generic ===
+Obvious sources of projects are 
+* bug reports: [https://forum.megaglest.org/index.php?board=23.0 on the forums], [http://sourceforge.net/p/megaglest/bugs/ on sourceforge] (legacy), on GitHub (new - [https://github.com/MegaGlest/megaglest-source/issue game engine] and [https://github.com/MegaGlest/megaglest-data/issue assets])
+* feature requests: [https://forum.megaglest.org/index.php?board=21.0 on the forums], [http://sourceforge.net/p/megaglest/feature-requests/ on sourceforge] (legacy)
+* discussions on [https://forum.megaglest.org/index.php?board=20.0 the general forum]
+* your personal experiences while playing the game.
 
 === New Pathfinder  ===
 
