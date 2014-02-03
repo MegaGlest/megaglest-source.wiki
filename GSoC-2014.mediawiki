@@ -10,7 +10,7 @@ Being accepted as a Google Summer of Code student is quite competitive. Accepted
 
 When writing your proposal or asking for help from the general MegaGlest community don't assume people are familiar with the ideas here.
 
-If there is no specific contact given you can ask questions on our IRC channel on freenode at #megaglest. For more context inforamtion see [http://megaglest.org/contact.html/ the MegaGlest contacts page] for information on available forums, mailing lists and how to subscribe.
+If there is no specific contact given you can ask questions on our IRC channel on freenode at #megaglest. For more context see the [http://megaglest.org/development.html MegaGlest development web page] and [http://megaglest.org/contact.html contact the developers] on the projects' forums and mailing lists.
 
 === Adding a Proposal ===
 
@@ -35,11 +35,11 @@ When adding an idea to this section, please try to include the following data:
 :*mailing list or IRC channel for your demo/library/module
 :*your name and email address for contact (if you're willing to be a mentor)
 
-If you are not a developer but have a good idea for a proposal, get in contact with relevant developers first.
+If you are not a developer but have a good idea for a proposal, please get in contact with relevant developers first.
 
 == Ideas  ==
 
-'''How to find ideas?''' Obvious sources of projects are the bugs database, the forum, and your list and IRC channel ideas.
+'''How to find ideas?''' Obvious sources of projects are the GitHub issue lists ([https://github.com/MegaGlest/megaglest-source/issues engine], [https://github.com/MegaGlest/megaglest-data/issues assets]), the [https://forum.megaglest.org/index.php?board=23.0 bug reports] and [https://forum.megaglest.org/index.php?board=21.0 features requests] on the forums and [https://forum.megaglest.org/index.php?board=20.0 the general forum], as well as your personal experiences when playing the game.
 
 === Generic ===
 
@@ -58,7 +58,7 @@ A pathfinder in game that performs well under a load of 1000 -> 1500 concurrent 
 
 C++ is the main language of MegaGlest, therefore the code should be in C++. The more you know about C++, OpenGL, and Pathfinding techniques the better.
 
-This idea encompasses so much different stuff the student is not expected to know everything before he starts coding (but will certainly know a lot when he's done!).
+This idea encompasses so much different stuff the student is not expected to know everything before he starts coding (but will certainly get to know a lot in the process!).
 
 Skill level: medium to advanced
 
