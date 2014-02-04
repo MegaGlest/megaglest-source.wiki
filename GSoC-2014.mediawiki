@@ -68,3 +68,24 @@ Skill level: medium to advanced
 
 '''Mentor:'''
 Mark Vejvoda (SoftCoder) as general mentor and someone to ask for directions.
+
+=== Upgrade from SDL 1.2 to 2.0  ===
+
+Currently MegaGlest uses SDL 1.2. The current use (especially for multi-language keybaord input) among other things is messy. We'd like to take advantage of the VAST IMPROVEMENTS in SDL 2.0 (see here: [https://icculus.org/SteamDevDays/SteamDevDays2014-SDL2.pdf])
+
+Likewise there are many other wonderful items in SDL 2 such as cross platform dialog boxes and many other clean interfaces that would allow us to clean up a lot of our input handling as well as some resource management offered by this great update.
+
+'''Expected results:'''
+
+A clean implementation of input device handling using SDL2.0 using a unified way of processing input and handling resource and libraries in a unified manner.
+
+'''Knowledge prerequisite:'''
+
+C/C++ is the main language of MegaGlest, therefore the code should be in C++. The more you know about C++, OpenGL, SDL, and internationalization the better.
+
+This upgrade would aim to streamline code that SDL2.0 handles better than our custom implementations, offering a more stable cross platform experience.
+
+Skill level: medium to advanced
+
+'''Mentor:'''
+Mark Vejvoda (SoftCoder) as general mentor and someone to ask for directions.
