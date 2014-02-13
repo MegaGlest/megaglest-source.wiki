@@ -52,11 +52,13 @@ Obvious sources of projects are
 Currently MegaGlest uses an A* (a-star) implementation for its pathfinding algorithm. During times in game where many units need to be moving and pathfinding, this can cause performance problems (or lagging). We would like someone to investigate plugging in an accurate / fast performing (possibly an AI pathfinding technique called flocking or swarm AI) alternative and possible replacement.
 
 An idea that looks promising:
-<br />[http://www.teamliquid.net/forum/viewmessage.php?topic_id=132171 Website] - This is a link with some explanation as to how Blizzard software handles pathfinding in SC2.
+<br />[http://www.teamliquid.net/forum/viewmessage.php?topic_id=132171 This teamliquid.net forum post] discusses how Blizzard software handles pathfinding in SC2.
 
 '''Expected results:'''
 
-A pathfinder in game that performs well under a load of 1000 -> 1500 concurrent units of different sizes on a complex map with various obstacles.
+A pathfinder in game that performs well under a load of 1000 -> 1500 concurrent units of different sizes on a complex map with various obstacles. 
+
+The work is to be delivered as a series of pull requests against the project Git repository.
 
 '''Knowledge prerequisite:'''
 
@@ -64,12 +66,14 @@ C++ is the main language of MegaGlest, therefore the code should be in C++. The 
 
 This idea encompasses so much different stuff the student is not expected to know everything before he starts coding (but will certainly get to know a lot in the process!).
 
-Skill level: medium to advanced
+The work is to be delivered as a series of pull requests against the project Git repository.
+
+*Skill level*: medium to advanced
 
 '''Mentor:'''
 Mark Vejvoda (SoftCoder) as general mentor and someone to ask for directions.
 
-=== Upgrade from SDL 1.2 to 2.0  ===
+=== Upgrade from SDL 1.2 to 2.0 ===
 
 Currently MegaGlest uses SDL 1.2. The current use (especially for multi-language keybaord input) among other things is messy. We'd like to take advantage of the VAST IMPROVEMENTS in SDL 2.0 (see here: [https://icculus.org/SteamDevDays/SteamDevDays2014-SDL2.pdf])
 
@@ -85,7 +89,29 @@ C/C++ is the main language of MegaGlest, therefore the code should be in C++. Th
 
 This upgrade would aim to streamline code that SDL2.0 handles better than our custom implementations, offering a more stable cross platform experience.
 
-Skill level: medium to advanced
+*Skill level*: medium to advanced
 
 '''Mentor:'''
 Mark Vejvoda (SoftCoder) as general mentor and someone to ask for directions.
+
+=== Masterserver REST API ===
+
+The MegaGlest network game architecture consists of multiple game clients, optionally a headless server and a masterserver which retrieves, stores and returns information on past and present game servers, games played and attending players, as well as about available game mods. Currently, clients and headless server use simple HTTP GET queries to make requests to the masterserver to both send and retrieve information. The master server is currently written in simple procedural PHP 5.2 code.
+
+As part of this project, the communication protocol between game clients and headless servers on the one hand, and the masterserver on the other end, is to be redesigned to become a HTTP REST API. Additionally, a new masterserver implementation based on this API shall be developed.
+
+'''Expected results:'''
+
+* HTTP REST API design documentation (on the project wiki), similar to http://developer.github.com/v3/
+* Masterserver implementation in (object oriented) Python, Ruby, or PHP
+* The work is to be delivered as a series of pull requests against the project Git repository
+
+'''Knowledge Prerequisite:'''
+
+* Prior experience (must be demonstrated) in designing or implementing a RESTful API
+* Alternatively experience in designing or implementing any structured communication protocol and >= 2 years experience in using a common RESTful API
+
+*Skill level*: medium to advanced
+
+'''Mentor:'''
+Tom Reynolds (tomreyn) as general mentor and someone to ask for directions.
