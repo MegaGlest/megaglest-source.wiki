@@ -68,9 +68,10 @@ This idea encompasses so much different stuff the student is not expected to kno
 
 The work is to be delivered as a series of pull requests against the project Git repository.
 
-*Skill level*: medium to advanced
+''Skill level:'' medium to advanced
 
 '''Mentor:'''
+
 Mark Vejvoda (SoftCoder) as general mentor and someone to ask for directions.
 
 === Upgrade from SDL 1.2 to 2.0 ===
@@ -89,9 +90,10 @@ C/C++ is the main language of MegaGlest, therefore the code should be in C++. Th
 
 This upgrade would aim to streamline code that SDL2.0 handles better than our custom implementations, offering a more stable cross platform experience.
 
-*Skill level*: medium to advanced
+''Skill level:'' medium to advanced
 
 '''Mentor:'''
+
 Mark Vejvoda (SoftCoder) as general mentor and someone to ask for directions.
 
 === Masterserver REST API ===
@@ -111,7 +113,8 @@ As part of this project, the communication protocol between game clients and hea
 * Prior experience (must be demonstrated) in designing or implementing a RESTful API
 * Alternatively experience in designing or implementing any structured communication protocol and >= 2 years experience in using a common RESTful API
 
-*Skill level*: medium to advanced
+''Skill level:'' medium to advanced
 
 '''Mentor:'''
+
 Tom Reynolds (tomreyn) as general mentor and someone to ask for directions.
