@@ -21,10 +21,10 @@ As a "normal user" who does _not_ have write access to the repositories, you do:
 **      If you've made a quite popular mistake - "cloned repository without data (submodules)", 
       then you should do this:
 ```
-    git submodule update --init --recursive`
-    cd data/glest_game`
-    git checkout master`
-    cd ../..`
+    git submodule update --init --recursive
+    cd data/glest_game
+    git checkout master
+    cd ../..
 ```
 That's it. Read on below on how to track updates.
 
