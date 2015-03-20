@@ -39,3 +39,34 @@ Here's how we did it:
 Terminal output running the above commands: 
 
 https://paste.kde.org/punqvxect/6yujgt
+
+
+***
+***
+
+Since MegaGlest 3.11.1 our sequence should look like this:
+
+Start:
+> (1) in the megaglest-data repository, on the 'develop' branch, use "git flow release start 3.11.1" to create a release branch.
+
+> (2) in the megaglest-data repository, on the 'release' branch, run "git flow release publish 3.11.1"
+
+> (3) in the megaglest-data repository, on the 'release' branch, commit changes reguired for release (if you know any).
+
+> (4) in the megaglest-source repository, on the 'develop' branch, use "git flow release start 3.11.1" to create a release branch.
+
+> (5) in the megaglest-source repository, on the 'release' branch, run "git flow release publish 3.11.1"
+
+> (6) in the megaglest-source repository, on the 'release' branch, set a version number for release (3.11.1 > version.txt etc.) and commit other changes reguired for release, e.g. synchronize submodules.
+
+
+Finish:
+> (7) in the megaglest-masterserver and megaglest-data-source repositories merge changes from 'develop' to 'master' (if merge is needed) and set there release tags, "git checkout master && git tag 3.11.1 && git push --tags" (setting a tag is possible also by github api).
+
+> (8) in the megaglest-data repository, on the 'release' branch, run "git flow release finish 3.11.1", then "git checkout develop && git push; git checkout master && git push && git push --tags".
+
+> (9) in the megaglest-source repository, on the 'release' branch, synchronize data submodule (its 'master' branch or '3.11.1'), then run "git flow release finish 3.11.1", then "git checkout develop && git push; git checkout master && git push && git push --tags".
+
+> (10) in the megaglest-source and megaglest-data repositories on the 'master' branch or on '3.11.1' build release packages/archives.
+
+> (11) in the megaglest-source repository, checkout to 'develop' branch and set version number for development (e.g. 3.12-dev > version.txt etc.) and commit/push it.
