@@ -15,13 +15,13 @@ wget -qO- https://api.github.com/repos/MegaGlest/megaglest-source/releases | gre
 
 ## Step 2
 
-Now that you know the internal Release ID, you can get download stats for each of the files ("assets") you uploaded. These are listed (in JSON format, and in correlation to their filenames) at
+Now that you know the internal Release ID, you can get download stats for each of the files ("assets") you uploaded. These are listed (in JSON format, and in correlation to their file names) at
 ```
 https://api.github.com/repos/MegaGlest/megaglest-source/releases/RELEASE_ID/assets
 ```
 (Replace **RELEASE_ID** by the Release ID you determined in step 1.)
 
-An imprecise and error-prone script which returns the download stats for a given Release ID:
+An imprecise and error-prone script which returns the download statistics for a given Release ID:
 ``` bash
 RELEASE_ID="153116"
 wget -qO- https://api.github.com/repos/MegaGlest/megaglest-source/releases/$RELEASE_ID/assets | awk -F: '/"(name|download_count)":/ {print $2}' | sed -e 's/^ *//' -e 's/,$//' -e ':a;/"$/{N;s/\n//;ba}' -e 's/,$//' | sort -nrk 2
@@ -36,8 +36,9 @@ RELEASE_ID=`wget -qO- https://api.github.com/repos/MegaGlest/megaglest-source/re
 wget -qO- https://api.github.com/repos/MegaGlest/megaglest-source/releases/$RELEASE_ID/assets | awk -F: '/"(name|download_count)":/ {print $2}' | sed -e 's/^ *//' -e 's/,$//' -e ':a;/"$/{N;s/\n//;ba}' -e 's/,$//' | sort -nrk 2
 ```
 
-As a more complete script, dubbed `github_download_stats.sh` 
+## github_download_stats.sh
 
+Finally, here's a script based on the approach above.
 
     #!/bin/bash
     ORGREPO=$1
