@@ -35,3 +35,25 @@ TAG="3.9.1"
 RELEASE_ID=`wget -qO- https://api.github.com/repos/MegaGlest/megaglest-source/releases | grep -B1 '"tag_name": "'$TAG'"' | awk -F: '/"id":/ {print $2}' | tr -d ' ,'`
 wget -qO- https://api.github.com/repos/MegaGlest/megaglest-source/releases/$RELEASE_ID/assets | awk -F: '/"(name|download_count)":/ {print $2}' | sed -e 's/^ *//' -e 's/,$//' -e ':a;/"$/{N;s/\n//;ba}' -e 's/,$//' | sort -nrk 2
 ```
+
+As a more complete script, dubbed `github_download_stats.sh` 
+
+
+    #!/bin/bash
+    ORGREPO=$1
+    TAG=$2
+    
+    if [[ $1 == '' || $2 == '' ]]
+    then
+      echo 'Error: Incorrect number of parameters provided.' >&2
+      echo ''
+      echo 'Usage:'
+      echo '  '"`basename $0`"' <GITHUB_ORGANIZATION>/<GITHUB_REPOSITORY> <RELEASE_TAG>'
+      echo ''
+      echo 'Example:'
+      echo '  '"`basename $0`"' MegaGlest/megaglest-source 3.9.1'
+      exit 1
+    fi
+
+    RELEASE_ID=`wget -qO- "https://api.github.com/repos/${ORGREPO}/releases" | grep -B1 '"tag_name": "'$TAG'"' | awk -F: '/"id":/ {print $2}' | tr -d ' ,'`
+    wget -qO- "https://api.github.com/repos/${ORGREPO}/releases/${RELEASE_ID}/assets" | awk -F: '/"(name|download_count)":/ {print $2}' | sed -e 's/^ *//' -e 's/,$//' -e ':a;/"$/{N;s/\n//;ba}' -e 's/,$//' | sort -k2 -nr
