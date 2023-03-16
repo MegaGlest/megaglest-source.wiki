@@ -1,4 +1,4 @@
-# Info_
+# Info
 
 *Git flow - a successful Git branching model*
 
