@@ -1,3 +1,3 @@
-We currently use Travis CI for building MegaGlest on Linux (only) on every commit:
+We currently use GitHub Actions for building MegaGlest:
 
-https://travis-ci.org/MegaGlest/megaglest-source/builds
+[![CMake](https://github.com/MegaGlest/megaglest-source/actions/workflows/cmake.yml/badge.svg)](https://github.com/MegaGlest/megaglest-source/actions/workflows/cmake.yml)
